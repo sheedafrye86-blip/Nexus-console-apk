@@ -15,5 +15,5 @@ jobs:
         with:
           app-name: "NexusConsole"
           package-name: "com.nexus.consoleapp"
-          website-url: "https://github.io" # Your active live website URL
+          website-url: https://sheedafrye86-blip.github.io/Nexus-console-apk/
 
